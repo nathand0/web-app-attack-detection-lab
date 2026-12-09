@@ -1,5 +1,5 @@
-# ai_security_testing_lab
-AI-augmented cybersecurity testing pipeline using Splunk ML anomaly detection, Nmap, Nikto, and VirusTotal to simulate and analyze real-world attacks against DVWA.
+# Web App Attack & Detection Lab
+Web app attack and detection lab: SQL injection, command injection, and brute force against DVWA in Docker, with Nmap/Nikto scans analyzed in Splunk (including ML anomaly detection).
 
 ## Environment Architecture:
 Attacker Machine: MacBook Pro M2 running Ubuntu VM (UTM)
